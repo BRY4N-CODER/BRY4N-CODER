@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+IT student from the Polytechnic University of the Philippines, focused on web development and real-world system solutions.
 <!--
 **BRY4N-CODER/BRY4N-CODER** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
